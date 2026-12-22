@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cross-Session Memory",
+    "description": "Saves a lightweight session snapshot after each turn and brings the memory card, relevant old memories, and recent progress into new conversations. Local data only.",
+    "detail": "docs/DETAIL.md"
+  }
+}

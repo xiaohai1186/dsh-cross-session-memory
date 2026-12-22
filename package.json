@@ -1,0 +1,43 @@
+{
+  "name": "@xiaohai../dsh-cross-session-memory",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 的本地跨会话记忆插件：每轮保存轻量快照，下一次对话自动带回固定记忆卡、相关旧记忆与最近进度。",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "cross-session",
+    "local-first"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "examples",
+    "docs",
+    "tests"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

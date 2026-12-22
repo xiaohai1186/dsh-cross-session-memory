@@ -1,0 +1,16 @@
+- insert:
+    - id: dsh-cross-session-memory
+      name: '@xiaohai../dsh-cross-session-memory'
+      config:
+        sharedMemoryRoot: ''
+        memoryCardFile: 'MEMORY_CARD.md'
+        sessionIndexSubdir: 'sessions'
+        topK: 4
+        minScore: 0.2
+        snippetChars: 520
+        recentEntries: 2
+        recentEntryChars: 720
+        cardChars: 2400
+        maxContextChars: 5000
+        snapshotChars: 1100
+        timeoutMs: 12000
