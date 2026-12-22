@@ -4,6 +4,8 @@
 
 每轮结束留下一条轻量的会话快照；下一次提问时，自动带回你的固定记忆卡、相关旧记忆和最近进度。数据保存在本地 Markdown 目录中，不需要数据库或云端账号。
 
+公开源码仓库：<https://github.com/xiaohai1186/dsh-cross-session-memory>（MIT）。npm 包与源码的验收记录见 [docs/RELEASE.md](docs/RELEASE.md)。
+
 > 状态：`0.1.0`，面向 DSH `0.3.0-rc.4` 实现与验证。DSH 插件 API 仍在快速变化，升级 DSH 后请先跑测试或查看更新记录。
 
 ## 它解决什么
@@ -31,7 +33,7 @@
 
 ### 通过 DSH 插件管理器（npm）
 
-0.1.0 已发布到公共 npm registry。可在 DSH 的插件管理器或插件页按完整包名安装 `@xiaohai../dsh-cross-session-memory`，启用后重新加载页面或重启 DSH。第三方精选索引（dsh-market / awesome-dsh-plugin）尚未收录本包，因此现在不能把它们当作已经可搜索到的入口。
+0.1.0 已发布到公共 npm registry 和 [GitHub 源码仓库](https://github.com/xiaohai1186/dsh-cross-session-memory)。可在 DSH 的插件管理器或插件页按完整包名安装 `@xiaohai../dsh-cross-session-memory`，启用后重新加载页面或重启 DSH。已向第三方精选索引（awesome-dsh-plugin）提交[收录 PR #25594](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/25594)；在维护者合并前，它**尚未被索引收录**，不能把 dsh-market 当成已经可搜索到的入口。
 
 ### 通过 DSH CLI（适合 CLI profile）
 
